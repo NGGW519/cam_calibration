@@ -2,3 +2,11 @@
 __pycache__/
 *.pyc
 .env
+
+# 일부 이미지만 업로드
+main/images/**/*.png
+!main/images/capture_20261202_1553*.png
+!main/images/capture_20261202_1554*.png
+!main/images/calib/corners_capture_20261202_1553*.png
+!main/images/calib/corners_capture_20261202_1554*.png
+!main/images/calib/coverage.png

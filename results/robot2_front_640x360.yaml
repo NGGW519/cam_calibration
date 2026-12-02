@@ -1,0 +1,20 @@
+image_width: 640
+image_height: 360
+camera_name: front_color
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [453.264737, 0.000000, 330.639924, 0.000000, 452.304304, 185.848313, 0.000000, 0.000000, 1.000000]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [0.147506, -0.484516, 0.000164, 0.000723, 0.451073]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [453.264737, 0.000000, 330.639924, 0.000000, 0.000000, 452.304304, 185.848313, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000]
